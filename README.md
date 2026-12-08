@@ -1,5 +1,5 @@
 # Documentação técnica — Sistema de Comunicação Segura
-
+****
 ## 1. Visão geral
 
 O projeto implementa uma simulação de troca de mensagens entre Alice e Bob. O
@@ -25,6 +25,8 @@ O canal de comunicação simulado é a pasta `mensagens/`. Não há servidor,
 conexão TCP ou comunicação de rede: cada mensagem é gravada como um arquivo
 JSON e lida pela outra sessão.
 
+**Aluno:** Felipe Rodrigo Ferreira
+**RA** 2580519
 ## 2. Arquitetura e arquivos
 
 | Arquivo/pasta | Responsabilidade |
