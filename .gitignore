@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local secrets
+**/private.pem
+/alice_keys/
+/bob_keys/
+/ca_keys/
+.env
+.env.*
+!.env.example
+
+# Local message queue and temporary packet files
+/mensagens/
+*.tmp
